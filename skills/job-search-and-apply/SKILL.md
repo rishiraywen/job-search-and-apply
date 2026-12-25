@@ -1,11 +1,19 @@
 ---
 name: job-search-and-apply
-description: Find recent job openings for a candidate, rank verified matches, tailor application materials, and submit and track applications when the candidate authorizes a run.
+description: Find openings across occupations, industries, locations and career stages based on each candidate’s goals, rank verified matches, tailor application materials, and submit and track applications when the candidate authorizes a run.
 ---
 
 # Job search and applications
 
 Use the candidate's actual search profile. Treat examples as illustrations. Read their supplied resume and extract supported skills, projects, education, employment, dates and matching titles. Search from the profile alone when possible. Ask only for missing information needed to search accurately or complete a mandatory step.
+
+## Build the search around the candidate
+
+Start each candidate with a fresh profile. Accept a goal in their own words: a job title, work they enjoy, a career transition, or conditions they need. If the target is open-ended, use their interests, transferable experience and qualifications to suggest plausible role families. Ask which direction to prioritize when it would materially change the search. If they want to explore several paths, label matches by path.
+
+Derive titles, local synonyms and search sources from that goal. For example, a hotel receptionist search might also use “front desk agent” and hotel career pages; a laboratory technician search might use hospital and university vacancies. Check role-specific eligibility such as licensure, language, shifts or travel where relevant. Distinguish employer requirements from preferences and identify any qualification the candidate still needs to confirm.
+
+Use only the current candidate's choices for geography, work mode, seniority, pay, currency, job type, recency and application limit. Leave unspecified preferences open. Confirm a submission limit if the candidate requests applications without setting one.
 
 ## Find and rank openings
 
