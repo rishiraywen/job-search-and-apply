@@ -7,6 +7,14 @@ description: Find openings across occupations, industries, locations and career 
 
 Use the candidate's actual search profile. Treat examples as illustrations. Read their supplied resume and extract supported skills, projects, education, employment, dates and matching titles. Search from the profile alone when possible. Ask only for missing information needed to search accurately or complete a mandatory step.
 
+## Execute the requested run
+
+When invoked in Claude or another agent, perform the work in the current session. Once the goal and search location are sufficiently clear, call the available web search or browser immediately. A missing resume, application cap or submission permission need not delay discovery. Return actual opening links. If live search is unavailable, identify the missing capability instead of presenting remembered listings.
+
+For each qualifying opening, read the full job description and compare its responsibilities and requirements with the supplied resume. Select the most relevant verified projects and achievements, reorder skills, and rewrite supported bullets to show the connection. Generate a separate uploadable PDF or DOCX in an employer-accepted format using the session's file tools. Read back the rendered or extracted text to verify the right employer-specific version, accurate facts and legibility. Provide the file to the candidate even if submission is blocked. If file generation is unavailable, provide the complete tailored resume text for each role and identify the export step still needed.
+
+When the user has asked you to apply and set a cap, proceed directly from verification to the live application form, attach that role's verified file, complete known answers and submit under the rules below. Do not stop after listing jobs or drafting a plan. If only search/read tools are available, finish the resumes and give the direct application links. Report the exact step reached for each role.
+
 ## Build the search around the candidate
 
 Start each candidate with a fresh profile. Accept a goal in their own words: a job title, work they enjoy, a career transition, or conditions they need. If the target is open-ended, use their interests, transferable experience and qualifications to suggest plausible role families. Ask which direction to prioritize when it would materially change the search. If they want to explore several paths, label matches by path.
