@@ -1,0 +1,31 @@
+# This repository is public. Never commit personal job-search data.
+job-search-private/
+private/
+resumes/
+applications/
+
+# Resumes, letters and trackers
+*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+*.csv
+*.xls
+*.xlsx
+*.ods
+
+# Saved answers and run details
+answers*.md
+answers*.json
+profile*.md
+profile*.json
+run.json
+.env*
+
+# Computer clutter
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
