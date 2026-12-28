@@ -56,6 +56,11 @@ Open every job you intend to show. A search result is a lead, not proof.
 - Merge duplicates using employer, job ID and link. Keep the employer's own link.
 - If a job states two experience levels, show both and score the stricter one.
 - For remote jobs, check which countries are eligible.
+- Read the duties, not just the title. "QA Engineer" can mean software testing or factory inspection, and "Test Engineer" can mean chip hardware. Drop jobs from a different profession.
+- Check requirements that decide eligibility: professional licence or registration, language, graduation year, nationality, residence or local experience. Never assume the candidate has them. If unknown, ask and hold the job.
+- If an advert limits applicants by gender, age or similar, say so plainly and let the candidate decide.
+- Leave out adverts that say the vacancy is not active yet, or whose company name looks like a test entry. Say why.
+- If the page gives two salaries, job types or dates, show both.
 - Reject jobs that ask for fees, deposits, bank details or OTPs, and warn the candidate. Do not pay or recommend paying to unlock contact details.
 
 ## 4. Score out of 100
@@ -65,7 +70,7 @@ Drop jobs that clearly break a hard limit, then score the rest:
 | Part | Points | Full marks when |
 |---|---:|---|
 | Skills | 35 | The resume shows every required skill; give a proportional share otherwise |
-| Experience | 25 | Within the stated range; about 12 if short by up to a year, 0 if short by more than two |
+| Experience | 25 | Within the stated range; about 12 if short by up to a year, 0 if short by more than two. If no level is stated, give 15 and say "not stated" |
 | Role fit | 15 | Duties match the target role |
 | Location | 15 | Place and work mode both suit; 0 if not eligible |
 | Freshness | 10 | 10 up to 7 days, 7 up to 14, 4 up to 30, 0 if older or undated |

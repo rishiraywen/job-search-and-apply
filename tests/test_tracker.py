@@ -55,6 +55,9 @@ class TrackerTest(unittest.TestCase):
     def test_flags(self):
         old = (date.today() - timedelta(days=31)).isoformat()
         self.assertIn("over 30 days", self.add(1, **{"date-posted": old}))
+        for n, days, text in ((2, 181, "may be forgotten"), (3, -2, "in the future")):
+            when = (date.today() - timedelta(days=days)).isoformat()
+            self.assertIn(text, self.add(n, **{"date-posted": when}))
         out = self.run_cmd("add", "--company", "No Date Co", "--role", "QA", "--location", "Pune",
                            "--link", "https://jobs.example.com/x", "--live", "Live")
         self.assertIn("undated", out)

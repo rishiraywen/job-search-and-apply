@@ -47,6 +47,22 @@ In both modes it stops and asks for you at a login, new account, CAPTCHA, OTP, p
 - "Search for new jobs every hour from 8 am to 8 pm. Do not apply."
 - "Which applications need a follow-up?"
 
+## Sample result
+
+This person, company and job are made up.
+
+> **1. QA Trainee, Example Software, Pune: 86/100 (Live)**
+> Posted 3 days ago. Salary: unknown.
+> Skills 26/35, experience 25/25, role 15/15, location 10/15, freshness 10/10.
+> **Best match:** manual testing and Playwright, both shown in your college project.
+> **Biggest gap:** SQL is required but is not in your resume. The job is office-only, and you prefer hybrid.
+> **Files:** `Asha_ExampleSoftware_QATrainee_Resume.docx` and `Asha_ExampleSoftware_QATrainee_Cover_Letter.docx`
+> **ATS audit:** 8/9. Keywords are Partial: 13 of 20 are true for you.
+> **Don't add unless true:** SQL, TypeScript, API testing.
+>
+> **Also found:** 7 closed jobs left out, 2 unconfirmed jobs listed separately, 1 site blocked.
+> **Next step:** check the resume, then say "fill in the form in Review mode".
+
 ## Hourly search
 
 Do one normal search first, then ask for hourly updates. The assistant app does the scheduling, so it must support scheduled tasks. In the Claude desktop app, the app must be open and the computer awake and online. Each run uses some of your plan's usage.
@@ -70,4 +86,8 @@ The skill never saves passwords, OTPs, bank details or ID numbers.
 - [tracker.md](skills/job-search-and-apply/references/tracker.md): how the spreadsheet works
 - `tests`: automatic checks and a fake practice form
 
-To run the checks: `python -m unittest discover tests`
+To run the checks: `python -m unittest discover tests`. GitHub also runs them on every pull request.
+
+## Licence
+
+[MIT](LICENSE): anyone may use, change and share this skill.

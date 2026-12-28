@@ -152,8 +152,13 @@ def flags(row):
         found.append("undated")
     else:
         try:
-            if (date.today() - date.fromisoformat(row["date_posted"])).days > 30:
+            age = (date.today() - date.fromisoformat(row["date_posted"])).days
+            if age > 180:
+                found.append("over 6 months old, may be forgotten")
+            elif age > 30:
                 found.append("over 30 days old")
+            elif age < 0:
+                found.append("posting date is in the future")
         except ValueError:
             found.append("unreadable posting date")
     return found
