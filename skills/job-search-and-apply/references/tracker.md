@@ -8,7 +8,7 @@ If Python is unavailable, keep the same columns by hand and apply the same check
 
 ## Columns
 
-`id, company, role, location, link, job_id, source, score, live, status, date_posted, date_checked, date_applied, resume_used, proof, follow_up_date, notes`
+`id, company, role, location, link, job_id, source, score, live, status, date_posted, date_checked, date_applied, resume_used, cover_letter, proof, follow_up_date, notes`
 
 - `live`: Live, Unconfirmed or Closed
 - `status`: Found, Prepared, Needs me, Submitted, Unclear, Interview, Offer, Rejected, Closed
@@ -23,7 +23,7 @@ Run `python scripts/tracker.py COMMAND --help` for all options.
 | Command | Purpose |
 |---|---|
 | `add --company --role --location --link --live [--job-id --source --score --date-posted --notes]` | Save a job. Prints `NEW` or `DUPLICATE`, plus any `FLAG` |
-| `update ID [--status --live --score --resume --link --notes ...]` | Change a job. Setting `--live` records today's check |
+| `update ID [--status --live --score --resume --cover-letter --link --notes ...]` | Change a job. Setting `--live` records today's check |
 | `start-run --mode review [--limit N]` | Start a Review run |
 | `start-run --mode auto --limit N --min-score X --roles "a;b" --locations "a;b" --sites "a;b" --confirmed` | Start an Auto run after the candidate's yes |
 | `begin ID [--approved]` | Final check before clicking Submit. Prints `ALLOW` or `BLOCK`. Review mode needs `--approved`, meaning the candidate said yes to this job |

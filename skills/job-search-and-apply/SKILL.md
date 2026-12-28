@@ -1,6 +1,6 @@
 ---
 name: job-search-and-apply
-description: Find live jobs for any occupation, country or experience level, verify and score them, tailor a truthful resume for each, fill in or submit applications through Chrome, and track everything in a private spreadsheet. Use when someone wants to search for jobs, check whether openings are still live, tailor a resume to a job, apply to jobs, look for new jobs since last time, or follow up on applications.
+description: Find live jobs for any occupation, country or experience level, verify and score them, write a truthful ATS-friendly resume and cover letter for each, fill in or submit applications through Chrome, and track everything in a private spreadsheet. Use when someone wants to search for jobs, check whether openings are still live, tailor a resume or cover letter to a job, apply to jobs, get new jobs every hour or since last time, or follow up on applications.
 ---
 
 # Job search and apply
@@ -10,7 +10,9 @@ Do the work in this session: search, open pages, make files and fill in forms. R
 Read these when you reach the step that needs them:
 
 - [references/sources.md](references/sources.md): where to search, and how to tell whether a page is live
+- [references/resume-and-letter.md](references/resume-and-letter.md): ATS resume and cover letter rules
 - [references/chrome-apply.md](references/chrome-apply.md): connecting Chrome and applying step by step
+- [references/hourly-search.md](references/hourly-search.md): searching for new jobs every hour
 - [references/tracker.md](references/tracker.md): tracker columns, statuses and commands
 
 ## Rules that always apply
@@ -69,17 +71,19 @@ Drop jobs that clearly break a hard limit, then score the rest:
 
 For each job show the total, the five parts, the best match and the biggest gap. Show unknown salary as "unknown"; if there is a firm salary floor, hold the job and ask. Without a resume, skills cannot be scored: say the score is provisional.
 
-## 5. Resume
+## 5. ATS resume and cover letter
 
-For each chosen job make one tailored PDF or DOCX: single column, standard headings, no text inside images, named `Name_Company_Role`. Reorder and reword facts the resume already supports. Use the job's wording only where it is true. Keep real titles, dates and employers.
+For every Live job on the shortlist, make a customized ATS-friendly resume and a separate cover letter, both based on that job's description. Follow [resume-and-letter.md](references/resume-and-letter.md).
 
-Open the finished file and check the facts, company name and layout. List missing skills for the candidate; do not put them in the resume. If you cannot make files, give the full text and say which step remains.
+Use DOCX, or PDF if the employer asks for it. Reorder and reword facts the resume already supports, and use the job's wording only where it is true. Keep real titles, dates and employers.
+
+Open each finished file and check the facts, company name and layout. List missing skills for the candidate; do not put them in either document. If you cannot make files, give the full text and say which step remains.
 
 ## 6. Apply
 
 Follow [chrome-apply.md](references/chrome-apply.md). Use the Claude in Chrome extension if connected. If not, explain how to connect it and carry on with search and resumes.
 
-**Review mode (default).** Fill in the form, show the job, resume and every answer, and wait for a yes before submitting. Each yes covers one application.
+**Review mode (default).** Fill in the form, show the job, resume, cover letter and every answer, and wait for a yes before submitting. Each yes covers one application.
 
 **Auto mode.** Only when the candidate turns it on for this run and gives all of: maximum applications, minimum score, allowed roles and locations, and allowed sites. Show the rules once and get a yes. Then submit matching jobs without asking each time, unless the browser tool itself requires confirmation. It ends with the run and never carries over.
 
@@ -97,11 +101,13 @@ Suggest a follow-up 7-10 days after applying. Draft the message, but let the can
 
 **New jobs only:** when asked to repeat a search, reuse the saved profile, search again, and show only jobs the tracker reports as NEW. Also recheck saved jobs that are not yet applied for and mark any that closed.
 
+**Every hour:** if the candidate wants automatic searches, set them up with [hourly-search.md](references/hourly-search.md). Hourly runs search and prepare only; they never submit.
+
 ## 8. Final report
 
 Keep it short, in this order:
 
-1. Best jobs: score, Live mark, date, salary, best match, biggest gap and direct link
+1. Best jobs: score, Live mark, date, salary, best match, biggest gap, direct link, and its resume and cover letter
 2. Applications submitted, each with its proof
 3. Jobs that need the candidate, and exactly what to do
 4. Sources searched, and sources blocked

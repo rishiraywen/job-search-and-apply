@@ -29,9 +29,9 @@ Then register the run with `tracker.py start-run`.
 1. **Check.** Open the job page now. Confirm it is Live and update the tracker. Skip anything already Submitted or Unclear.
 2. **Choose the form.** Prefer the employer's own form. On a portal, read its current rules on automation first. If automation is not allowed or you cannot tell, prepare everything, mark Needs me, and let the candidate submit.
 3. **Read the whole form** before typing, including later pages if they can be reached without submitting. Read the full page, not only the visible part: quick "interactive elements" views can miss required questions further down. If a stop condition below applies, mark Needs me with `tracker.py update ID --status "Needs me" --notes "reason"`.
-4. **Fill in** using only saved answers and resume facts. Attach the tailored resume for this job. Leave optional unknowns blank. Do not tick marketing or talent-pool consent.
-5. **Review.** Read the form back: company, role, attached file name and every answer.
-6. **Get permission.** In Review mode, show the job, resume and all answers, and wait for yes. In Auto mode, confirm the job fits every rule.
+4. **Fill in** using only saved answers and resume facts. Attach the resume for this job, and its cover letter if the form accepts one. Leave optional unknowns blank. Do not tick marketing or talent-pool consent.
+5. **Review.** Read the form back: company, role, attached file names and every answer.
+6. **Get permission.** In Review mode, show the job, resume, cover letter and all answers, and wait for yes. In Auto mode, confirm the job fits every rule.
 7. **Reserve.** Run `tracker.py begin`. Submit only if it prints `ALLOW`.
 8. **Submit once.** Never double-click or refresh to resend.
 9. **Look for proof:** a success message, confirmation page or reference number.

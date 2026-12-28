@@ -160,6 +160,14 @@ class TrackerTest(unittest.TestCase):
         t.save()
         self.assertIn("Fake Co 1", self.run_cmd("followups"))
 
+    def test_older_tracker_without_cover_letter_still_opens(self):
+        self.add(1)
+        path = Path(self.dir) / "tracker.csv"
+        path.write_text(path.read_text(encoding="utf-8-sig").replace("cover_letter,", "").replace(",,,,,\n", ",,,,\n"),
+                        encoding="utf-8")
+        self.run_cmd("update", 1, "--cover-letter", "letter.docx")
+        self.assertEqual(self.rows()[0]["cover_letter"], "letter.docx")
+
     def test_refuses_git_folder_and_neutralises_formulas(self):
         self.add(1, company="=HYPERLINK(1)")
         self.assertTrue(self.rows()[0]["company"].startswith("'="))

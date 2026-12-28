@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
 COLUMNS = ["id", "company", "role", "location", "link", "job_id", "source", "score", "live",
-           "status", "date_posted", "date_checked", "date_applied", "resume_used", "proof",
+           "status", "date_posted", "date_checked", "date_applied", "resume_used", "cover_letter", "proof",
            "follow_up_date", "notes"]
 STATUSES = ["Found", "Prepared", "Needs me", "Submitted", "Unclear", "Interview", "Offer",
             "Rejected", "Closed"]
@@ -91,7 +91,8 @@ class Tracker:
         if self.csv_path.exists():
             with open(self.csv_path, newline="", encoding="utf-8-sig") as handle:
                 reader = csv.DictReader(handle)
-                if reader.fieldnames != COLUMNS:
+                missing = set(COLUMNS) - set(reader.fieldnames or [])
+                if missing - {"cover_letter"} or set(reader.fieldnames) - set(COLUMNS):
                     raise Refused("tracker.csv has unexpected columns. Fix or rename it; nothing was changed.")
                 self.rows = list(reader)
 
@@ -188,6 +189,8 @@ def update(t, a):
         row["score"] = str(a.score)
     if a.resume is not None:
         row["resume_used"] = a.resume
+    if a.cover_letter is not None:
+        row["cover_letter"] = a.cover_letter
     if a.live:
         row["date_checked"] = today()
         if a.live == "Closed" and row["status"] in ("Found", "Prepared", "Needs me"):
@@ -342,7 +345,7 @@ def parser():
     c.add_argument("--link", type=valid_link)
     c.add_argument("--score", type=valid_score)
     c.add_argument("--date-posted", type=valid_date)
-    for name in ("job-id", "source", "resume", "proof", "notes"):
+    for name in ("job-id", "source", "resume", "cover-letter", "proof", "notes"):
         c.add_argument("--" + name)
     c.set_defaults(run=update)
 
