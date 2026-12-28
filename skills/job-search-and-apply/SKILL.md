@@ -1,6 +1,6 @@
 ---
 name: job-search-and-apply
-description: Find live jobs for any occupation, country or experience level, verify and score them, write a truthful ATS-friendly resume and cover letter for each, fill in or submit applications through Chrome, and track everything in a private spreadsheet. Use when someone wants to search for jobs, check whether openings are still live, tailor a resume or cover letter to a job, apply to jobs, get new jobs every hour or since last time, or follow up on applications.
+description: Find live jobs for any occupation, country or experience level, verify and score them, write a truthful ATS-friendly resume and cover letter for each, fill in or submit applications through Chrome, and track everything in a private spreadsheet. Use when someone wants to search for jobs, check whether openings are still live, tailor a resume or cover letter to a job, audit a resume for ATS problems, apply to jobs, get new jobs every hour or since last time, or follow up on applications.
 ---
 
 # Job search and apply
@@ -10,6 +10,7 @@ Do the work in this session: search, open pages, make files and fill in forms. R
 Read these when you reach the step that needs them:
 
 - [references/sources.md](references/sources.md): where to search, and how to tell whether a page is live
+- [references/ats-audit.md](references/ats-audit.md): the 9 required ATS checks
 - [references/resume-and-letter.md](references/resume-and-letter.md): ATS resume and cover letter rules
 - [references/chrome-apply.md](references/chrome-apply.md): connecting Chrome and applying step by step
 - [references/hourly-search.md](references/hourly-search.md): searching for new jobs every hour
@@ -73,7 +74,9 @@ For each job show the total, the five parts, the best match and the biggest gap.
 
 ## 5. ATS resume and cover letter
 
-For every Live job on the shortlist, make a customized ATS-friendly resume and a separate cover letter, both based on that job's description. Follow [resume-and-letter.md](references/resume-and-letter.md).
+For every Live job on the shortlist, make a customized ATS-friendly resume and a separate cover letter, both based on that job's description. Before writing, read [ats-audit.md](references/ats-audit.md) and [resume-and-letter.md](references/resume-and-letter.md).
+
+Audit every resume against its job posting using the 9 checks in ats-audit.md. Fix what can truthfully be fixed, audit again, and show the score with each resume. This step is required, including in hourly runs. If asked only to check an existing resume, give the full audit report.
 
 Use DOCX, or PDF if the employer asks for it. Reorder and reword facts the resume already supports, and use the job's wording only where it is true. Keep real titles, dates and employers.
 

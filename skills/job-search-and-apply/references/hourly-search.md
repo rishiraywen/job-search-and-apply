@@ -22,7 +22,7 @@ Each run starts with no memory, so the prompt must be complete. Fill in the brac
 1. Search newest first, using "last 24 hours" or "date posted" filters where a site has them. Check company job feeds and hiring systems every run, and rotate through the portals so no site is hit heavily. If a site blocks or warns, leave it alone for the rest of the day.
 2. Add each job to the tracker. Continue only with those marked `NEW`.
 3. Open, verify and score them as usual. A job can be new to the tracker but old: show its posting date, and put jobs posted in the last 24 hours first. Label undated jobs.
-4. For new Live jobs at or above the minimum score, make an ATS resume and cover letter, up to 5 jobs per run. List any left over.
-5. Report only new jobs: title, company, score, date, link and files. If there are none, reply "No new jobs this hour" and nothing more.
+4. For new Live jobs at or above the minimum score, make an ATS resume and cover letter, up to 5 jobs per run. Audit each resume with [ats-audit.md](ats-audit.md). List any left over.
+5. Report only new jobs: title, company, score, date, link, files and ATS audit result. If there are none, reply "No new jobs this hour" and nothing more.
 
 Hourly runs never apply, even if Auto mode was used before. Auto mode needs a fresh yes in a live chat.

@@ -1,6 +1,8 @@
 # ATS resume and cover letter
 
-An ATS (applicant tracking system) is the software many employers use to read and search applications. No format guarantees a pass, so never promise one or invent an "ATS score".
+An ATS (applicant tracking system) is the software many employers use to read and search applications. No format guarantees a pass, so never promise one or claim to know an employer's ATS score.
+
+The 9 checks in [ats-audit.md](ats-audit.md) are required for every resume. Read them before writing.
 
 Make both documents for every Live job on the shortlist, each based on that job's own description. If the shortlist is longer than 10, start with the 10 best and offer the rest.
 
@@ -17,10 +19,10 @@ List its required skills, preferred skills, main duties, exact job title, and an
 ## 2. ATS resume
 
 - One column, standard font, normal text. No tables, text boxes, images, icons, skill bars or columns.
-- Name and contact details in the main page, not in the header or footer.
+- Under the name, put the posting's exact job title as a headline for the role being applied for. Then email, phone, LinkedIn and city, all in the main page and not in the header or footer.
 - Standard headings: Summary, Skills, Work Experience, Projects, Education, Certifications. Leave out empty ones.
-- Each job: real title, employer, location and dates in one consistent format, newest first.
-- Use important terms naturally where they are true. Write a term in full with its short form once, such as "Application Programming Interface (API)". Never stuff keywords or hide text.
+- Each job: real title, employer, location and dates as `Mon YYYY – Mon YYYY`, newest first.
+- Use important terms naturally where they are true. Use the posting's exact wording, and an abbreviation only if the posting uses it. Never stuff keywords or hide text.
 - Start bullets with an action and include results only if the resume gives them. Never add numbers.
 - One page for under about 5 years of experience, otherwise two. Follow local custom where it differs.
 - Leave out photo, age, religion, marital status and ID numbers unless local law or the form requires them.
@@ -42,13 +44,13 @@ Use DOCX unless the employer asks for PDF. Write each document in simple Markdow
 
 ```
 python scripts/ats_docx.py build resume.md Name_Company_Role_Resume.docx
-python scripts/ats_docx.py check Name_Company_Role_Resume.docx --resume
+python scripts/ats_docx.py check Name_Company_Role_Resume.docx --resume --title "Exact Job Title" --keywords keywords.txt
 python scripts/ats_docx.py build letter.md Name_Company_Role_Cover_Letter.docx
 python scripts/ats_docx.py check Name_Company_Role_Cover_Letter.docx
 ```
 
 Supported Markdown: `# Name`, `## Section`, `### Job title, Employer, Dates`, `- bullet` and plain lines. Any other good document tool is fine if the result follows the same rules.
 
-`check` prints the text as software would read it and reports layout problems. Read that text against the original resume: every fact, date and name must match, and the company and role must be right. For a PDF, confirm the text can be selected and is in the right order.
+`check` prints the text as software would read it and reports layout problems. Read that text against the original resume: every fact, date and name must match, and the company and role must be right. Then finish the audit. For a PDF, confirm the text can be selected and is in the right order.
 
-Save files in the private folder, record both names in the tracker, and show the candidate what changed and which skills are missing.
+Save files in the private folder, record both names in the tracker, and show the candidate the audit score, what changed and which skills are missing.

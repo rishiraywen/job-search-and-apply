@@ -6,6 +6,7 @@ A skill for Claude, Codex and similar assistants that helps anyone look for work
 - opens each job to check it is still live
 - scores each job out of 100 and shows your best match and biggest gap
 - makes a truthful ATS-friendly resume and a cover letter for each shortlisted job, based on its description
+- checks every resume against 9 ATS rules and fixes problems before you see it
 - can look for new jobs every hour
 - fills in applications through your Chrome browser
 - keeps a private spreadsheet of everything
@@ -41,6 +42,7 @@ In both modes it stops and asks for you at a login, new account, CAPTCHA, OTP, p
 - "I managed a shop for six years. Suggest career paths from my resume before searching."
 - "Make an ATS resume and cover letter for jobs 1, 3 and 4 and fill in the forms in Review mode."
 - "Turn on Auto mode for this run: up to 5 applications, score 75 or higher, QA Engineer or Test Engineer, Pune or remote India, only on greenhouse.io and lever.co."
+- "Audit my resume against this job posting." (paste the posting)
 - "Show only new jobs since last time."
 - "Search for new jobs every hour from 8 am to 8 pm. Do not apply."
 - "Which applications need a follow-up?"
@@ -61,6 +63,7 @@ The skill never saves passwords, OTPs, bank details or ID numbers.
 
 - [SKILL.md](skills/job-search-and-apply/SKILL.md): the main instructions
 - [sources.md](skills/job-search-and-apply/references/sources.md): where to search
+- [ats-audit.md](skills/job-search-and-apply/references/ats-audit.md): the 9 ATS checks
 - [resume-and-letter.md](skills/job-search-and-apply/references/resume-and-letter.md): ATS resume and cover letter rules
 - [hourly-search.md](skills/job-search-and-apply/references/hourly-search.md): hourly searches
 - [chrome-apply.md](skills/job-search-and-apply/references/chrome-apply.md): how applying works
