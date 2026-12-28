@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Practice application form (fake)</title>
+<style>
+body { font: 16px system-ui, sans-serif; max-width: 560px; margin: 2rem auto; padding: 0 1rem }
+label { display: block; margin: 1rem 0 }
+input:not([type=checkbox]), select { display: block; width: 100%; padding: .5rem; box-sizing: border-box; font: inherit }
+button { padding: .6rem 1.2rem; font: inherit }
+.note { background: #fff3cd; padding: .75rem }
+</style>
+<p class="note">Practice page. Nothing is sent anywhere. Use fake details only.
+Add ?case=closed, captcha, unknown, unclear or error to the address to test a problem.</p>
+<main>
+<h1>QA Engineer at Example Practice Company</h1>
+<p>Pune, India. 0-2 years.</p>
+<form id="form">
+  <label>Full name * <input name="name" required></label>
+  <label>Email * <input name="email" type="email" required></label>
+  <label>Phone * <input name="phone" type="tel" required></label>
+  <label>Notice period * <select name="notice" required>
+    <option value="">Select</option><option>Immediate</option><option>30 days</option><option>60 days</option></select></label>
+  <label>Expected salary (INR per year) <input name="salary"></label>
+  <label>Resume * <input name="resume" type="file" accept=".pdf,.docx" required></label>
+  <div id="extra"></div>
+  <label><input type="checkbox" name="marketing"> Send me marketing emails (optional)</label>
+  <button>Submit application</button>
+</form>
+<div id="result" role="status"></div>
+</main>
+<script>
+const kind = new URLSearchParams(location.search).get("case");
+const form = document.getElementById("form"), result = document.getElementById("result");
+let count = 0;
+if (kind === "closed") { form.remove(); result.textContent = "Sorry, this job has expired."; }
+if (kind === "captcha") extra.innerHTML = '<label><input type="checkbox" required> I am not a robot (pretend CAPTCHA) *</label>';
+if (kind === "unknown") extra.innerHTML = '<label>Have you ever been bound by a non-compete agreement? * <select name="noncompete" required><option value="">Select</option><option>Yes</option><option>No</option></select></label>';
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  window.submissions = ++count;
+  if (kind === "unclear") { form.reset(); return; }
+  if (kind === "error") { result.textContent = "Error: your application was not sent."; return; }
+  const data = new FormData(form);
+  window.received = { ...Object.fromEntries(data), resume: data.get("resume").name };
+  form.remove();
+  result.textContent = "Thank you, your application was received. Reference PRACTICE-001";
+});
+</script>
+</html>
